@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Se torne um revendedor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <p id="ajuda">Precisa de ajuda? Fale com uma de nossas atendentes.</p>
+
+    <nav>
+        <div class="cabeca">
+            <a href="index.html" class="logo">
+                <img  id="logoimg" src="imagens/logo.png" alt="Logo">
+            </a>
+            <div class="meio">
+                <a href="sobrenos.html" class="opcoes">Sobre nós</a>
+                <a href="catalogo.html" class="opcoes">Catálogo</a>
+                <a href="form.html" class="opcoes">Se torne um revendedor</a>
+            </div>
+
+            <div class="user">
+                <div class="opcoes" id="login">Login</div>
+                <img class="icon" src="imagens/user.png" alt="">
+                <img class="icon" src="imagens/cart.png" alt="">
+            </div>
+        </div>
+        <div class="linha"></div>
+    </nav>
+
+    <div class="insb">
+        <p id="insb">Área de Inscrição</p>
+    </div>
+
+    <div class="insbox">
+        <div id="insbox">
+            <form action="" method="POST">
+                <p class="insop">Insira seu nome completo: <input class="insinp" required type="text"></p>
+                <p class="insop">Insira seu e-mail de contato: <input class="insinp" required type="email"></p>
+                <p class="insop" id="insdata">Insira sua data de nascimento: <input class="insinp" required type="date"></p>
+    
+                <div class="genradio">
+                    <p id="gentit">Qual seu gênero?(opcional)</p>
+                    <label class="genop">                    
+                        <input   type="radio" name="genero" value="masculino" id="masculino">
+                        <span class="incus"></span>
+                        Masculino
+                    </label>
+                    <label class="genop">                    
+                        <input type="radio" name="genero" value="feminino" id="feminino">
+                        <span class="incus"></span>
+                        Feminino
+                    </label>
+                    <label class="genop">                    
+                        <input type="radio" name="genero" value="nao-binario" id="naob">
+                        <span class="incus"></span>
+                        Não-binário
+                    </label>
+                    <label class="genop">                    
+                        <input type="radio" name="genero" value="outro" id="outro">
+                        <span class="incus"></span>
+                        Outro
+                    </label>
+                </div>
+                
+                <div id="insbut">
+                    <input class="insbut" type="reset" value="Limpar campos">
+                    <input class="insbut" type="submit" value="Enviar Formulário">
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <p id="enviotit">Obrigado pelo interesse!</p>
+    <p id="envio">Garantimos o envio de um email resposta em até 30 dias úteis após sua solicitação.</p>
+
+    <footer id="rodape">© [2023] Ju cosméticos. Todos os direitos reservados. ~form.html</footer>
+
+</body>
+</html>
